@@ -1,0 +1,25 @@
+
+doctype html
+html
+    head
+        title= title
+    body
+        h1 My Books Library
+        p Welcome to my personal book collection.
+
+        a(href="/update-cobj") Add a new book
+
+        h2 Your collection
+
+        table(border="1")
+            thead
+                tr
+                    th Book Title
+                    th Author
+                    th ISBN
+            tbody
+                each book in data
+                    tr
+                        td= book.properties.book_title
+                        td= book.properties.author
+                        td= book.properties.isbn
